@@ -2,7 +2,7 @@ export default function Home() {
   return (
     <main>
       <nav>
-        <h2>Vaibhavi mestha.</h2>
+        <h2>Kavya.</h2>
         <div>
           <a href="#home">Home</a>
           <a href="#about">About</a>
@@ -13,7 +13,7 @@ export default function Home() {
       </nav>
 
       <section id="home">
-        <h1>Hi, I'm Vaibhavi mestha 👋</h1>
+        <h1>Hi, I'm Kavya👋</h1>
         <h2>Computer Science Engineering Student</h2>
         <p>
           I am passionate about programming,
@@ -50,7 +50,7 @@ export default function Home() {
       </section>
 
       <footer>
-        © 2026 Vaibhavi mestha. All Rights Reserved.
+        © 2026 Kavya. All Rights Reserved.
       </footer>
     </main>
   );
